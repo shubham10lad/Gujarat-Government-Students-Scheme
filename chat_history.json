@@ -1,0 +1,79 @@
+[
+  {
+    "id": "8919c507-97f5-4361-b364-2ac1072bed22",
+    "title": "hy",
+    "timestamp": "01 Dec, 11:43 AM",
+    "messages": [
+      {
+        "role": "user",
+        "content": "hy"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi there! How can I help you today?"
+      },
+      {
+        "role": "user",
+        "content": "i am shubham"
+      },
+      {
+        "role": "assistant",
+        "content": "Hi Shubham! How can I help you today? Are you looking for information about the Mukhyamantri Yuva Swavalamban Yojana (MYSY) scholarship scheme?"
+      },
+      {
+        "role": "user",
+        "content": "what is my name?"
+      },
+      {
+        "role": "assistant",
+        "content": "You didn't mention your name, Shubham. You said you are Shubham, but we didn't discuss your name previously."
+      }
+    ]
+  },
+  {
+    "id": "dce0f08a-c066-4b61-9839-e45fc80a2be1",
+    "title": "what is my name ?",
+    "timestamp": "01 Dec, 11:44 AM",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what is my name ?"
+      },
+      {
+        "role": "assistant",
+        "content": "I don't have that information. I'm Sahayak, your student counselor, and I'd be happy to help you with any questions you have about the MYSY scholarship scheme, but I don't have any information about your personal details. Would you like to know more about the scheme?"
+      },
+      {
+        "role": "user",
+        "content": "i already tell you my name, tell me what is my name"
+      },
+      {
+        "role": "assistant",
+        "content": "I'm sorry, I made a mistake. You didn't tell me your name. This is the start of our conversation, and I don't have any information about you. Can you please tell me your name?"
+      }
+    ]
+  },
+  {
+    "id": "00a0f0b2-2658-4242-82aa-82ae887e90f5",
+    "title": "mane 3 ae schemes vise thodi thodi mah...",
+    "timestamp": "01 Dec, 11:57 AM",
+    "messages": [
+      {
+        "role": "user",
+        "content": "mane 3 ae schemes vise thodi thodi mahiti aap"
+      },
+      {
+        "role": "assistant",
+        "content": "Bilkul! Maine aapko 3 schemes ke bare mein jankari dena hai. \n\n1. **BCK Scheme (Boys & Girls) for Scheduled Caste (SC) students**: Yeh scheme SC students ke liye hai, jinhone annual family income up to ₹2,50,000 hai. Yeh scheme 4 components mein divide kiya gaya hai: BCK-6.1 (freeship card), BCK-10 (hostel food), BCK-12 (1st year instruments), aur BCK-11 (M.Phil/Ph.D.). \n2. **Vanbandhu Kalyan Yojana (VKY) Scholarship**: Yeh scheme Scheduled Tribe (ST) students ke liye hai, jinhone annual family income up to ₹2,50,000 hai. Yeh scheme Tribal Development Department, Government of Gujarat ke through administer kiya jaata hai.\n3. **Namo Lakshmi Yojana**: Yeh scheme girls ke liye hai, jinhone annual family income up to ₹4,00,000 hai. Yeh scheme education department, Government of Gujarat ke through administer kiya jaata hai. Is scheme ke under, girl students ko ₹50,000 ki financial assistance milta hai, jise 4 saal tak divide kiya jaata hai.\n\nAapko aur jankari chahiye, toh aap Digital Gujarat portal par ja sakte hain."
+      },
+      {
+        "role": "user",
+        "content": "me tne gujarati ma saval puchyu, tme mane hindi ma kem javab aapo cho ?"
+      },
+      {
+        "role": "assistant",
+        "content": "Bilkul! Maine aapko gujarati mein jankari dena hai.\n\n1. **BCK Scheme (Boys & Girls) for Scheduled Caste (SC) students**: Yeh scheme SC students ke liye hai, jinhone annual family income up to ₹2,50,000 hai. Yeh scheme 4 components mein divide kiya gaya hai: BCK-6.1 (freeship card), BCK-10 (hostel food), BCK-12 (1st year instruments), aur BCK-11 (M.Phil/Ph.D.). \n2. **Vanbandhu Kalyan Yojana (VKY) Scholarship**: Yeh scheme Scheduled Tribe (ST) students ke liye hai, jinhone annual family income up to ₹2,50,000 hai. Yeh scheme Tribal Development Department, Government of Gujarat ke through administer kiya jaata hai.\n3. **Namo Lakshmi Yojana**: Yeh scheme girls ke liye hai, jinhone annual family income up to ₹4,00,000 hai. Yeh scheme education department, Government of Gujarat ke through administer kiya jaata hai. Is scheme ke under, girl students ko ₹50,000 ki financial assistance milta hai, jise 4 saal tak divide kiya jaata hai.\n\nAapko aur jankari chahiye, toh aap Digital Gujarat portal par ja sakte hain."
+      }
+    ]
+  }
+]

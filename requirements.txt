@@ -1,0 +1,8 @@
+flask
+langchain
+langchain-community
+langchain-ollama
+langchain-chroma
+ollama
+pypdf
+numpy
